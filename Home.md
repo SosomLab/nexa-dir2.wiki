@@ -1,0 +1,3 @@
+# Nexa Dir 2 Wiki
+
+초기화 중…
